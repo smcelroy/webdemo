@@ -1,12 +1,12 @@
-spring:
-  datasource:
-    url: jdbc:postgresql://localhost:5432/postgres
-    username: postgres
-    password: bobxxx
-    driver-class-name: org.postgresql.Driver
-
-  jpa:
-    hibernate:
-      ddl-auto: update  # creates/updates tables automatically; use 'none' in production
-    show-sql: true      # logs SQL statements in console
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/postgres
+#    username: postgres
+#    password: bobxxx
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update  # creates/updates tables automatically; use 'none' in production
+#    show-sql: true      # logs SQL statements in console
+#    database-platform: org.hibernate.dialect.PostgreSQLDialect

@@ -1,0 +1,1153 @@
+[
+  {
+    "word": "infer",
+    "tier": 1,
+    "acceptedStem": "infer",
+    "clues": {
+      "purpose": "get beyond what was said",
+      "mechanism": "moves from clues to a conclusion nobody stated",
+      "participants": "a listener or reader, plus evidence",
+      "characteristic": "unstated, reasoned, revisable",
+      "cause": "the information given is incomplete",
+      "analogy": "connecting dots",
+      "limits": "not a wild guess, not a proof",
+      "magnitude": "stronger than guess, weaker than prove",
+      "notThis": "imply (the speaker's act), assume (needs no evidence)",
+      "collocates": "___ from, ___ that",
+      "sentenceFrame": "From her long silence, I ___ that she disagreed.",
+      "register": "neutral to formal",
+      "emotion": "curiosity, sometimes suspicion",
+      "decomposition": "a root meaning carry + in"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "impl",
+        "explanation": "Implying is the speaker's act. The target is the listener's."
+      },
+      {
+        "answerStartsWith": "assum",
+        "explanation": "Assuming needs no evidence. The target works from clues."
+      },
+      {
+        "answerStartsWith": "deduc",
+        "explanation": "Close, but deduce implies strict logic from fixed rules."
+      }
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "tier": 1,
+    "acceptedStem": "ambigu",
+    "clues": {
+      "mechanism": "one wording supports two or more readings",
+      "participants": "a text or speaker, and an audience that splits",
+      "characteristic": "each reading is clear on its own",
+      "cause": "loose phrasing, or a word with two senses",
+      "analogy": "a fork in the road",
+      "limits": "not the same as unclear; not dodging on purpose",
+      "notThis": "vague (too little detail), equivocal (unclear on purpose)",
+      "collocates": "___ wording, ___ results, ___ statement",
+      "sentenceFrame": "The contract was ___: each side read the clause differently.",
+      "register": "neutral to formal",
+      "emotion": "puzzlement, frustration",
+      "decomposition": "a prefix meaning both ways + a root meaning drive"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "vag",
+        "explanation": "Vague means too little detail. The target means two clear readings."
+      },
+      {
+        "answerStartsWith": "equivoc",
+        "explanation": "Equivocal is ambiguity used on purpose. The target needn't be deliberate."
+      },
+      {
+        "answerStartsWith": "unclea",
+        "explanation": "Unclear is broader. The target means two or more distinct readings."
+      }
+    ]
+  },
+  {
+    "word": "undermine",
+    "tier": 1,
+    "acceptedStem": "undermin",
+    "clues": {
+      "purpose": "make something fail without attacking it head on",
+      "mechanism": "erodes the base so whatever sits on top loses support",
+      "participants": "someone with an agenda; a structure such as trust, authority, or a plan",
+      "characteristic": "gradual, often hidden",
+      "cause": "you can't or won't oppose it openly",
+      "analogy": "digging beneath a wall",
+      "limits": "not a direct attack; not always deliberate",
+      "magnitude": "milder than destroy, stronger than question",
+      "opposite": "bolster",
+      "notThis": "sabotage (deliberate destruction), refute (disprove)",
+      "collocates": "___ confidence, ___ authority, ___ efforts",
+      "sentenceFrame": "Years of broken promises slowly ___ her trust in the firm.",
+      "register": "neutral",
+      "emotion": "betrayal, for the one affected"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "erod",
+        "explanation": "Erode wears away naturally, with no agent. The target has one."
+      },
+      {
+        "answerStartsWith": "sabot",
+        "explanation": "Sabotage is deliberate and direct. The target can be slow and indirect."
+      },
+      {
+        "answerStartsWith": "weake",
+        "explanation": "Close, but the target weakens by removing the support underneath."
+      }
+    ]
+  },
+  {
+    "word": "pragmatic",
+    "tier": 1,
+    "acceptedStem": "pragmat",
+    "clues": {
+      "purpose": "get things done without waiting for perfect",
+      "mechanism": "judges ideas by whether they work",
+      "participants": "someone deciding under constraints",
+      "characteristic": "practical, flexible",
+      "cause": "time, money, or reality limits the options",
+      "analogy": "choosing the tool that fits the job",
+      "limits": "not cynical; not lazy",
+      "magnitude": "between idealistic and opportunistic",
+      "opposite": "idealistic",
+      "notThis": "practical (hands-on, useful), cynical (distrusts motives)",
+      "collocates": "___ approach, ___ solution, ___ decision",
+      "sentenceFrame": "Rather than chase a perfect plan, she took a ___ approach.",
+      "register": "neutral",
+      "emotion": "calm, unromantic",
+      "decomposition": "a root meaning deed or action"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "practic",
+        "explanation": "Practical is about usefulness. The target is about judging by results."
+      },
+      {
+        "answerStartsWith": "realis",
+        "explanation": "Close, but realistic is about seeing things accurately, not acting on them."
+      }
+    ]
+  },
+  {
+    "word": "exacerbate",
+    "tier": 1,
+    "acceptedStem": "exacerbat",
+    "clues": {
+      "purpose": "make a bad situation worse",
+      "mechanism": "adds fuel to a problem that already exists",
+      "participants": "a problem (pain, tension, a crisis) and whatever feeds it",
+      "characteristic": "worsens, never creates",
+      "cause": "a clumsy response or an aggravating condition",
+      "analogy": "pouring fuel on a fire",
+      "limits": "needs an existing problem; never used for good things",
+      "magnitude": "a step beyond leaving a problem alone",
+      "opposite": "mitigate, alleviate",
+      "notThis": "aggravate (more casual, also means to annoy), worsen (plain, any decline)",
+      "collocates": "___ the problem, ___ tensions, ___ symptoms",
+      "sentenceFrame": "Shouting only served to ___ the conflict.",
+      "register": "formal",
+      "emotion": "dread, helplessness",
+      "decomposition": "a root meaning harsh or bitter"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "aggrav",
+        "explanation": "Close, but aggravate is more casual and also means to annoy."
+      },
+      {
+        "answerStartsWith": "worse",
+        "explanation": "Plain and general. The target is formal and works on existing problems."
+      }
+    ]
+  },
+  {
+    "word": "reluctant",
+    "tier": 1,
+    "acceptedStem": "reluctan",
+    "clues": {
+      "purpose": "signal you are not eager, without refusing",
+      "mechanism": "you act while something inside pulls back",
+      "participants": "a person asked to do something",
+      "characteristic": "unwilling but not refusing",
+      "cause": "doubt about, or dislike of, the task",
+      "analogy": "dragging your feet",
+      "limits": "not a refusal; not shyness",
+      "magnitude": "between eager and refusing",
+      "opposite": "eager",
+      "notThis": "hesitant (unsure whether), averse (dislikes the idea itself)",
+      "collocates": "___ to admit, ___ to agree, a ___ participant",
+      "sentenceFrame": "He was ___ to leave, but agreed in the end.",
+      "register": "neutral",
+      "emotion": "inner resistance, unease",
+      "decomposition": "a root meaning to struggle against"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "hesit",
+        "explanation": "Hesitant is about being unsure. The target is about being unwilling."
+      },
+      {
+        "answerStartsWith": "unwill",
+        "explanation": "Unwilling is stronger, nearer to refusing."
+      },
+      {
+        "answerStartsWith": "avers",
+        "explanation": "Averse is a settled dislike, usually followed by to."
+      }
+    ]
+  },
+  {
+    "word": "inevitable",
+    "tier": 1,
+    "acceptedStem": "inevitab",
+    "clues": {
+      "purpose": "mark something as bound to happen",
+      "mechanism": "no available route avoids the result",
+      "participants": "an event, and those it will affect",
+      "characteristic": "certain and unavoidable",
+      "cause": "forces already in motion",
+      "analogy": "gravity",
+      "limits": "not merely likely; not necessarily bad",
+      "magnitude": "above probable, at the edge of certain",
+      "opposite": "avoidable",
+      "notThis": "probable (likely, not guaranteed), predictable (foreseeable, not necessarily unavoidable)",
+      "collocates": "___ consequence, ___ result, ___ conclusion",
+      "sentenceFrame": "With the debt this large, bankruptcy seemed ___.",
+      "register": "neutral",
+      "emotion": "resignation",
+      "decomposition": "a negative prefix + a root meaning to escape"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "unavoid",
+        "explanation": "Very close. The target is the standard word."
+      },
+      {
+        "answerStartsWith": "certa",
+        "explanation": "Certain is about knowledge. The target is about things bound to happen."
+      },
+      {
+        "answerStartsWith": "probab",
+        "explanation": "Probable only means likely. The target is bound to happen."
+      }
+    ]
+  },
+  {
+    "word": "nuance",
+    "tier": 1,
+    "acceptedStem": "nuanc",
+    "clues": {
+      "purpose": "capture the fine difference between close meanings",
+      "mechanism": "shades between two points that a blunt word merges",
+      "participants": "a writer or reader attending to fine detail",
+      "characteristic": "subtle, easy to miss",
+      "cause": "ideas too close for a single label",
+      "analogy": "shades of one color",
+      "limits": "not a big difference; not detail for its own sake",
+      "magnitude": "finer than a difference",
+      "opposite": "a crude generalization",
+      "notThis": "gist (the rough whole), detail (any small fact)",
+      "collocates": "subtle ___, ___ of meaning, miss the ___",
+      "sentenceFrame": "A good translator keeps the ___ of the original.",
+      "register": "neutral",
+      "emotion": "appreciation, delight in precision",
+      "decomposition": "from a word for shade, from a root for cloud"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "subtl",
+        "explanation": "Subtle is the adjective. The target is the noun."
+      },
+      {
+        "answerStartsWith": "differ",
+        "explanation": "Difference is broader. The target is the fine, easily missed kind."
+      },
+      {
+        "answerStartsWith": "shad",
+        "explanation": "Close, but shade is the image. The target is the abstract word."
+      }
+    ]
+  },
+  {
+    "word": "ambivalent",
+    "tier": 1,
+    "acceptedStem": "ambivalen",
+    "clues": {
+      "purpose": "name holding two opposing feelings at once",
+      "mechanism": "pulls toward and away from the same thing",
+      "participants": "a person facing a person, a choice, or a change",
+      "characteristic": "torn, unresolved",
+      "cause": "the thing has real merits and real costs",
+      "analogy": "a seesaw that never settles",
+      "limits": "not indifferent; not merely unsure of facts",
+      "magnitude": "more divided than undecided",
+      "opposite": "wholehearted",
+      "notThis": "indifferent (feels nothing either way), undecided (has not chosen)",
+      "collocates": "___ about, ___ feelings, ___ toward",
+      "sentenceFrame": "She felt ___ about the promotion: thrilled by the pay, dreading the hours.",
+      "register": "neutral",
+      "emotion": "a tug of war, unease",
+      "decomposition": "a prefix meaning both + a root meaning value or strength"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "indiffer",
+        "explanation": "Indifferent feels nothing. The target feels strongly both ways."
+      },
+      {
+        "answerStartsWith": "undecid",
+        "explanation": "Undecided has not chosen. The target holds opposite feelings, even after choosing."
+      },
+      {
+        "answerStartsWith": "conflict",
+        "explanation": "Conflicted is close and more casual."
+      }
+    ]
+  },
+  {
+    "word": "plausible",
+    "tier": 1,
+    "acceptedStem": "plausib",
+    "clues": {
+      "purpose": "judge whether something sounds believable",
+      "mechanism": "fits what you already know, so it seems possible",
+      "participants": "a claim or explanation, and a judge",
+      "characteristic": "seems true; not yet shown to be",
+      "cause": "it fits the facts available",
+      "analogy": "a key that fits the lock but has not turned",
+      "limits": "not shown true; not merely possible",
+      "magnitude": "above conceivable, below proven",
+      "opposite": "far-fetched",
+      "notThis": "probable (likely by the evidence), credible (deserves belief, often about a source)",
+      "collocates": "___ explanation, ___ excuse, a ___ story",
+      "sentenceFrame": "His excuse sounded ___, but nobody could check it.",
+      "register": "neutral",
+      "emotion": "cautious acceptance",
+      "decomposition": "a root meaning to applaud"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "probab",
+        "explanation": "Probable is about likelihood. The target is about how believable it sounds."
+      },
+      {
+        "answerStartsWith": "credib",
+        "explanation": "Credible fits sources and people. The target fits claims and explanations."
+      },
+      {
+        "answerStartsWith": "believ",
+        "explanation": "Believable is plainer."
+      },
+      {
+        "answerStartsWith": "feasib",
+        "explanation": "Feasible is about being doable, not true."
+      }
+    ]
+  },
+  {
+    "word": "concede",
+    "tier": 1,
+    "acceptedStem": "conced",
+    "clues": {
+      "purpose": "admit something you would rather not",
+      "mechanism": "gives up a point you have been defending",
+      "participants": "someone in a dispute, and the other side",
+      "characteristic": "reluctant, partial, polite",
+      "cause": "the other side proved the point, or pressure",
+      "analogy": "lowering a flag",
+      "limits": "not surrender of everything; not agreeing from the start",
+      "magnitude": "between resisting and fully agreeing",
+      "opposite": "insist",
+      "notThis": "admit (confess a fact), yield (give way under pressure)",
+      "collocates": "___ a point, ___ defeat, ___ that",
+      "sentenceFrame": "She had to ___ that her rival plan was cheaper.",
+      "register": "formal",
+      "emotion": "stung pride",
+      "decomposition": "a prefix meaning together + a root meaning to go"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "admit",
+        "explanation": "Admit confesses a fact. The target gives up a point in a dispute."
+      },
+      {
+        "answerStartsWith": "yield",
+        "explanation": "Yield gives way. The target accepts that the other side is right on a point."
+      },
+      {
+        "answerStartsWith": "surrend",
+        "explanation": "Surrender gives up everything."
+      },
+      {
+        "answerStartsWith": "acknowledg",
+        "explanation": "Acknowledge is neutral. The target costs you something."
+      }
+    ]
+  },
+  {
+    "word": "coherent",
+    "tier": 1,
+    "acceptedStem": "coheren",
+    "clues": {
+      "purpose": "judge whether the parts hang together",
+      "mechanism": "each part connects to the next, so the whole makes sense",
+      "participants": "a speaker or writer, and an audience following along",
+      "characteristic": "logical, connected, easy to follow",
+      "cause": "a clear underlying line of thought",
+      "analogy": "threads woven into one cloth",
+      "limits": "not just clear; not just correct",
+      "magnitude": "more connected than clear",
+      "opposite": "disjointed",
+      "notThis": "consistent (no contradictions), clear (easy to understand)",
+      "collocates": "a ___ argument, a ___ plan, a ___ narrative",
+      "sentenceFrame": "The report was ___: every section built on the one before.",
+      "register": "neutral",
+      "emotion": "the satisfaction of order",
+      "decomposition": "a prefix meaning together + a root meaning to stick"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "consist",
+        "explanation": "Consistent means no contradictions. The target means the parts connect and build."
+      },
+      {
+        "answerStartsWith": "clear",
+        "explanation": "Clear is about being easy to understand."
+      },
+      {
+        "answerStartsWith": "logic",
+        "explanation": "Logical is about reasoning only."
+      }
+    ]
+  },
+  {
+    "word": "mitigate",
+    "tier": 2,
+    "acceptedStem": "mitigat",
+    "clues": {
+      "purpose": "keep a harm from costing as much as it could",
+      "mechanism": "drains a harm's force while it arrives or is underway, without stopping it",
+      "participants": "someone answerable for a threat; the threat; a buffer such as sandbags or insurance",
+      "characteristic": "partial and ongoing",
+      "cause": "the harm cannot be fully avoided",
+      "analogy": "a dimmer, not a switch",
+      "limits": "does not remove the harm; not used for personal pain",
+      "magnitude": "between ignoring a harm and preventing it",
+      "opposite": "exacerbate",
+      "notThis": "alleviate (eases suffering), minimize (as small as possible)",
+      "collocates": "___ the risk, ___ the impact, ___ the damage",
+      "register": "formal",
+      "emotion": "sober, responsible wariness",
+      "decomposition": "a root meaning soft + a root meaning make"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "reduc",
+        "explanation": "Fits the frame, but its opposite is increase. The target's opposite is exacerbate."
+      },
+      {
+        "answerStartsWith": "minimi",
+        "explanation": "Minimize means as small as possible. The target only lessens the harm."
+      },
+      {
+        "answerStartsWith": "allevia",
+        "explanation": "Alleviate eases suffering, such as pain. The target works on risks and damage."
+      }
+    ]
+  },
+  {
+    "word": "scrutinize",
+    "tier": 2,
+    "acceptedStem": "scrutin",
+    "clues": {
+      "purpose": "catch what a quick look would miss",
+      "mechanism": "attention held on small parts, one at a time",
+      "participants": "an inspector or auditor, the thing inspected, the flaw hunted",
+      "characteristic": "slow, critical, thorough",
+      "cause": "stakes are high, or something seems off",
+      "analogy": "a magnifying glass",
+      "magnitude": "far past a glance or a skim",
+      "opposite": "skim",
+      "notThis": "monitor (watch over time), peruse (read at leisure)",
+      "collocates": "___ every detail, ___ the evidence",
+      "sentenceFrame": "Auditors will ___ every receipt for errors.",
+      "register": "formal",
+      "emotion": "suspicion, unease",
+      "decomposition": "a root meaning to search through rubbish"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "examin",
+        "explanation": "Close, but examine lacks the critical hunt for faults."
+      },
+      {
+        "answerStartsWith": "inspec",
+        "explanation": "Close, but inspect can be routine. The target is intense and critical."
+      },
+      {
+        "answerStartsWith": "analy",
+        "explanation": "Analyze breaks something down. The target hunts for flaws."
+      }
+    ]
+  },
+  {
+    "word": "candid",
+    "tier": 2,
+    "acceptedStem": "candid",
+    "clues": {
+      "purpose": "tell the truth without managing the reaction",
+      "mechanism": "speaks directly, with nothing disguised",
+      "participants": "a speaker, and a listener who asked for the truth",
+      "characteristic": "honest, sometimes uncomfortable",
+      "cause": "trust, or being asked directly",
+      "analogy": "an unposed photograph",
+      "limits": "honest but not cruel",
+      "magnitude": "between tactful and brutal",
+      "opposite": "evasive",
+      "notThis": "curt (short and rude), tactless (careless of feelings)",
+      "collocates": "___ opinion, ___ photo, ___ about",
+      "sentenceFrame": "I want your ___ opinion, even if it stings.",
+      "register": "neutral",
+      "emotion": "relief at hearing it, or a wince",
+      "decomposition": "a root meaning shining white"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "frank",
+        "explanation": "Nearly identical. The target also names the unposed photo."
+      },
+      {
+        "answerStartsWith": "honest",
+        "explanation": "Honest is broader. The target is about speaking openly and directly."
+      },
+      {
+        "answerStartsWith": "blunt",
+        "explanation": "Blunt leans harsh. The target needn't be."
+      }
+    ]
+  },
+  {
+    "word": "alleviate",
+    "tier": 2,
+    "acceptedStem": "allevia",
+    "clues": {
+      "purpose": "ease suffering",
+      "mechanism": "lightens the weight of a pain or burden",
+      "participants": "a sufferer, plus the pain, stress, or burden",
+      "characteristic": "eases, does not cure",
+      "cause": "someone is hurting",
+      "analogy": "lifting a load off a shoulder",
+      "limits": "about felt suffering, not about the risk of harm",
+      "magnitude": "between enduring pain and curing it",
+      "opposite": "aggravate",
+      "notThis": "mitigate (limits damage from a threat), cure (removes it entirely)",
+      "collocates": "___ pain, ___ poverty, ___ suffering",
+      "sentenceFrame": "A warm compress helped ___ the ache.",
+      "register": "formal",
+      "emotion": "relief, tenderness",
+      "decomposition": "a root meaning to lift or lighten"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "relie",
+        "explanation": "Close, but relieve is plainer. The target is more formal."
+      },
+      {
+        "answerStartsWith": "ease",
+        "explanation": "Close, but ease is plainer and less formal."
+      },
+      {
+        "answerStartsWith": "mitigat",
+        "explanation": "Mitigate limits harm from a threat. The target eases felt suffering."
+      }
+    ]
+  },
+  {
+    "word": "arbitrary",
+    "tier": 2,
+    "acceptedStem": "arbitr",
+    "clues": {
+      "purpose": "describe a choice with no reason behind it",
+      "mechanism": "decided by whim or power instead of principle",
+      "participants": "a decider, and people who must live with the decision",
+      "characteristic": "unreasoned, often unfair",
+      "cause": "no rule or evidence guided the choice",
+      "analogy": "a coin flip",
+      "limits": "not random chance: someone chose it",
+      "magnitude": "more groundless than debatable",
+      "opposite": "reasoned",
+      "notThis": "random (no one chose), capricious (changes with moods)",
+      "collocates": "___ decision, ___ rule, ___ limit",
+      "sentenceFrame": "The cutoff felt ___: nobody could say why it was fifty.",
+      "register": "neutral to formal",
+      "emotion": "frustration at unfairness",
+      "decomposition": "a root meaning to judge"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "rando",
+        "explanation": "Random means no one chose. The target means someone chose, with no reason."
+      },
+      {
+        "answerStartsWith": "capric",
+        "explanation": "Capricious is mood-driven and changeable. The target is just groundless."
+      }
+    ]
+  },
+  {
+    "word": "substantiate",
+    "tier": 2,
+    "acceptedStem": "substantiat",
+    "clues": {
+      "purpose": "make a claim believable",
+      "mechanism": "sets evidence under an assertion until it holds",
+      "participants": "a claimant, evidence, and a skeptic",
+      "characteristic": "evidence-based, formal",
+      "cause": "a claim is doubted or untested",
+      "analogy": "building a foundation under a house",
+      "limits": "not full proof; not just repeating the claim",
+      "magnitude": "stronger than mention, short of proving beyond doubt",
+      "opposite": "refute",
+      "notThis": "verify (check whether it is true), corroborate (back up with a second source)",
+      "collocates": "___ a claim, ___ an allegation",
+      "sentenceFrame": "He could not ___ his accusation with a single document.",
+      "register": "formal",
+      "emotion": "confidence that is earned",
+      "decomposition": "a root meaning substance"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "verif",
+        "explanation": "Verify checks whether it is true. The target supports a claim already made."
+      },
+      {
+        "answerStartsWith": "corrobor",
+        "explanation": "Corroborate adds a second source. The target is broader."
+      },
+      {
+        "answerStartsWith": "suppor",
+        "explanation": "Support is plain and general."
+      }
+    ]
+  },
+  {
+    "word": "refute",
+    "tier": 2,
+    "acceptedStem": "refut",
+    "clues": {
+      "purpose": "show a claim is wrong",
+      "mechanism": "tests a claim against evidence until it fails",
+      "participants": "someone who made a claim, and an opponent with evidence",
+      "characteristic": "succeeds only if the evidence really disproves",
+      "cause": "a claim looks false",
+      "analogy": "knocking out a pillar",
+      "limits": "not just denying; not just arguing back",
+      "magnitude": "beyond deny, beyond rebut",
+      "opposite": "substantiate",
+      "notThis": "deny (just says no), rebut (argues back, may fail)",
+      "collocates": "___ a claim, ___ an argument, ___ a theory",
+      "sentenceFrame": "The data ___ the claim that the drug worked.",
+      "register": "formal",
+      "emotion": "vindication",
+      "decomposition": "a root meaning to push back"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "den",
+        "explanation": "Deny just says no. The target proves it wrong."
+      },
+      {
+        "answerStartsWith": "rebut",
+        "explanation": "Rebut is only arguing back. The target succeeds."
+      },
+      {
+        "answerStartsWith": "disprov",
+        "explanation": "Very close. The target is the more formal one."
+      }
+    ]
+  },
+  {
+    "word": "conspicuous",
+    "tier": 2,
+    "acceptedStem": "conspicu",
+    "clues": {
+      "mechanism": "stands out sharply from what surrounds it",
+      "characteristic": "noticed whether wanted or not",
+      "cause": "contrast with the surroundings",
+      "analogy": "a red coat in a gray crowd",
+      "limits": "not famous; not beautiful",
+      "magnitude": "above noticeable, below glaring",
+      "opposite": "inconspicuous",
+      "notThis": "prominent (important, well placed), notorious (known for something bad)",
+      "collocates": "___ absence, ___ success, ___ by its absence",
+      "sentenceFrame": "Wearing neon orange to the funeral made him ___.",
+      "register": "formal",
+      "emotion": "self-consciousness, exposure",
+      "decomposition": "a prefix meaning together + a root meaning to look"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "obvio",
+        "explanation": "Obvious is about being easy to see or understand. The target adds standing out."
+      },
+      {
+        "answerStartsWith": "promin",
+        "explanation": "Prominent suggests importance. The target is just about being noticed."
+      },
+      {
+        "answerStartsWith": "notice",
+        "explanation": "Noticeable is milder."
+      }
+    ]
+  },
+  {
+    "word": "melancholy",
+    "tier": 2,
+    "acceptedStem": "melanchol",
+    "clues": {
+      "purpose": "name a quiet, reflective sadness",
+      "mechanism": "a low mood that settles without a sharp cause",
+      "participants": "a person, a place, a piece of music",
+      "characteristic": "gentle, lingering, sometimes pleasant",
+      "cause": "loss, time passing, a fading memory",
+      "analogy": "an overcast afternoon",
+      "limits": "not acute grief; not clinical depression",
+      "magnitude": "heavier than wistful, lighter than despair",
+      "opposite": "cheerful",
+      "notThis": "grief (sharp, tied to a loss), depression (clinical)",
+      "collocates": "a ___ mood, a ___ tune, a tinge of ___",
+      "sentenceFrame": "The empty playground gave the evening a ___ air.",
+      "register": "literary",
+      "emotion": "soft, aching sadness",
+      "decomposition": "Greek roots meaning black bile"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "wist",
+        "explanation": "Wistful is longing. The target is heavier."
+      },
+      {
+        "answerStartsWith": "sad",
+        "explanation": "Too plain. The target is a quiet, reflective sadness."
+      },
+      {
+        "answerStartsWith": "sorrow",
+        "explanation": "Sorrowful is sharper, tied to a loss."
+      }
+    ]
+  },
+  {
+    "word": "tenacious",
+    "tier": 2,
+    "acceptedStem": "tenaci",
+    "clues": {
+      "purpose": "describe holding on through difficulty",
+      "mechanism": "grips and does not let go",
+      "participants": "a person with a goal, and the obstacles",
+      "characteristic": "stubborn in a good way",
+      "cause": "strong commitment to a goal",
+      "analogy": "a bulldog jaw, a burr that sticks",
+      "limits": "not just stubborn; needs a goal",
+      "magnitude": "past persistent, near obstinate",
+      "opposite": "halfhearted",
+      "notThis": "stubborn (resists change), persistent (keeps trying)",
+      "collocates": "a ___ defender, a ___ grip, ___ in pursuit",
+      "sentenceFrame": "She was ___ in chasing the story, ignoring every refusal.",
+      "register": "neutral",
+      "emotion": "admiration, sometimes irritation",
+      "decomposition": "a root meaning to hold"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "persist",
+        "explanation": "Persistent keeps trying. The target also refuses to let go."
+      },
+      {
+        "answerStartsWith": "stubb",
+        "explanation": "Stubborn resists change. The target holds to a goal."
+      },
+      {
+        "answerStartsWith": "determ",
+        "explanation": "Determined is broader."
+      }
+    ]
+  },
+  {
+    "word": "wistful",
+    "tier": 2,
+    "acceptedStem": "wistful",
+    "clues": {
+      "purpose": "describe gentle longing for something past or out of reach",
+      "mechanism": "looks back or away with soft yearning",
+      "participants": "someone remembering, and a lost time or person",
+      "characteristic": "soft, sweet and sad",
+      "cause": "nostalgia, or a wish that cannot be met",
+      "analogy": "an old photograph",
+      "limits": "not grief; not bitter regret",
+      "magnitude": "lighter than melancholy, heavier than fond",
+      "notThis": "nostalgic (about the past specifically), melancholy (settled sadness)",
+      "collocates": "a ___ smile, a ___ look, ___ longing",
+      "sentenceFrame": "He watched the ferry leave with a ___ smile.",
+      "register": "literary",
+      "emotion": "a sweet ache"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "nostalg",
+        "explanation": "Nostalgic is about the past specifically. The target also covers unreachable wishes."
+      },
+      {
+        "answerStartsWith": "longing",
+        "explanation": "Longing is the feeling itself. The target describes the soft tone of it."
+      },
+      {
+        "answerStartsWith": "melanchol",
+        "explanation": "Melancholy is heavier and settled."
+      },
+      {
+        "answerStartsWith": "yearn",
+        "explanation": "Yearning is stronger."
+      }
+    ]
+  },
+  {
+    "word": "wary",
+    "tier": 2,
+    "acceptedStem": "wary",
+    "clues": {
+      "purpose": "describe careful alertness to possible danger",
+      "mechanism": "watches for trouble before committing",
+      "participants": "a person, and a possible threat or stranger",
+      "characteristic": "alert, cautious, not panicked",
+      "cause": "past experience, or signs of danger",
+      "analogy": "a cat circling an unfamiliar object",
+      "limits": "not fear; not certainty that someone is guilty",
+      "magnitude": "more alert than careful, less than afraid",
+      "opposite": "trusting",
+      "notThis": "cautious (careful in general), suspicious (believes wrongdoing has happened)",
+      "collocates": "___ of strangers, a ___ eye, a ___ glance",
+      "sentenceFrame": "After the last scam, he was ___ of anyone offering free advice.",
+      "register": "neutral",
+      "emotion": "guarded tension"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "caut",
+        "explanation": "Cautious is careful in general. The target is alert to a specific threat."
+      },
+      {
+        "answerStartsWith": "suspic",
+        "explanation": "Suspicious believes wrongdoing has happened or is planned. The target only watches for it."
+      },
+      {
+        "answerStartsWith": "afraid",
+        "explanation": "Afraid is fear. The target is alert caution."
+      },
+      {
+        "answerStartsWith": "guard",
+        "explanation": "Guarded is about hiding yourself. The target is about watching for danger."
+      }
+    ]
+  },
+  {
+    "word": "stoic",
+    "tier": 2,
+    "acceptedStem": "stoic",
+    "clues": {
+      "purpose": "describe someone who bears hardship without showing it",
+      "mechanism": "holds feeling inside and keeps going",
+      "participants": "a person under pain, loss, or pressure",
+      "characteristic": "calm, uncomplaining",
+      "cause": "a code of self-command, or habit",
+      "analogy": "a stone wall in a storm",
+      "limits": "not cold or numb: feeling is held, not absent",
+      "magnitude": "past composed, short of emotionless",
+      "opposite": "demonstrative",
+      "notThis": "indifferent (feels nothing), phlegmatic (naturally slow to react)",
+      "collocates": "___ silence, ___ acceptance, ___ in the face of",
+      "sentenceFrame": "He took the loss with ___ calm, then went back to work.",
+      "register": "neutral to literary",
+      "emotion": "admiration, sometimes unease at what is hidden",
+      "decomposition": "from a Greek school that taught calm endurance"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "impass",
+        "explanation": "Impassive is blank on the surface. The target also implies endurance."
+      },
+      {
+        "answerStartsWith": "calm",
+        "explanation": "Too plain. The target is calm under hardship."
+      },
+      {
+        "answerStartsWith": "phlegm",
+        "explanation": "Phlegmatic is a natural slowness to react. The target is chosen endurance."
+      }
+    ]
+  },
+  {
+    "word": "meticulous",
+    "tier": 2,
+    "acceptedStem": "meticul",
+    "clues": {
+      "purpose": "describe extreme care about small details",
+      "mechanism": "checks every part so nothing is missed",
+      "participants": "a worker, and work that needs accuracy",
+      "characteristic": "slow, careful, precise",
+      "cause": "high standards, or high stakes",
+      "analogy": "a watchmaker",
+      "limits": "not fussy or petty; the effort pays off",
+      "magnitude": "beyond careful, short of obsessive",
+      "opposite": "sloppy",
+      "notThis": "thorough (covers everything), fastidious (hard to please)",
+      "collocates": "___ attention to detail, ___ planning, ___ research",
+      "sentenceFrame": "His ___ notes let anyone repeat the experiment.",
+      "register": "formal",
+      "emotion": "quiet pride in precision",
+      "decomposition": "a root meaning fear, originally fear of mistakes"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "thorou",
+        "explanation": "Thorough covers everything. The target also stresses fine detail."
+      },
+      {
+        "answerStartsWith": "careful",
+        "explanation": "Careful is plainer and weaker."
+      },
+      {
+        "answerStartsWith": "fastid",
+        "explanation": "Fastidious is hard to please. The target is about care in work."
+      },
+      {
+        "answerStartsWith": "pedant",
+        "explanation": "Pedantic is excessive attention to rules."
+      }
+    ]
+  },
+  {
+    "word": "curtail",
+    "tier": 2,
+    "acceptedStem": "curtail",
+    "clues": {
+      "purpose": "describe cutting something short or back",
+      "mechanism": "cuts away part of an activity or supply",
+      "participants": "someone with authority, and an activity, budget, or freedom",
+      "characteristic": "partial, imposed",
+      "cause": "cost, risk, or control",
+      "analogy": "shortening a rope",
+      "limits": "not ending it; not trimming for neatness",
+      "magnitude": "between letting it continue and abolishing it",
+      "opposite": "expand",
+      "notThis": "abolish (end entirely), trim (cut a little, often neatly)",
+      "collocates": "___ spending, ___ freedoms, ___ activities",
+      "sentenceFrame": "The council voted to ___ late night opening hours.",
+      "register": "formal",
+      "decomposition": "a root meaning short"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "limit",
+        "explanation": "Limit sets a ceiling. The target cuts something back."
+      },
+      {
+        "answerStartsWith": "reduc",
+        "explanation": "Reduce is plainer. The target suggests cutting short or restricting."
+      },
+      {
+        "answerStartsWith": "restrict",
+        "explanation": "Restrict limits access. The target cuts down the activity itself."
+      },
+      {
+        "answerStartsWith": "cut",
+        "explanation": "Cut is plain and general."
+      }
+    ]
+  },
+  {
+    "word": "ubiquitous",
+    "tier": 2,
+    "acceptedStem": "ubiquit",
+    "clues": {
+      "purpose": "describe something found everywhere",
+      "mechanism": "appears in every place you look",
+      "participants": "a thing or technology, and the people who meet it",
+      "characteristic": "everywhere at once",
+      "cause": "wide adoption or cheap spread",
+      "analogy": "air",
+      "limits": "not merely common; not famous",
+      "magnitude": "above common, at the edge of universal",
+      "opposite": "rare",
+      "notThis": "prevalent (widespread in a group), universal (true of all)",
+      "collocates": "a ___ presence, ___ technology, ___ in modern life",
+      "sentenceFrame": "Smartphones are ___: on every bus, desk, and sidewalk.",
+      "register": "formal",
+      "emotion": "sometimes weariness",
+      "decomposition": "a root meaning where"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "prevalen",
+        "explanation": "Prevalent is widespread in a group or time. The target is everywhere."
+      },
+      {
+        "answerStartsWith": "common",
+        "explanation": "Common is milder."
+      },
+      {
+        "answerStartsWith": "univers",
+        "explanation": "Universal applies to all by definition."
+      },
+      {
+        "answerStartsWith": "pervasi",
+        "explanation": "Pervasive spreads through. The target is present in every place."
+      }
+    ]
+  },
+  {
+    "word": "ephemeral",
+    "tier": 3,
+    "acceptedStem": "ephemer",
+    "clues": {
+      "mechanism": "exists briefly, then is gone",
+      "characteristic": "lasting very little time",
+      "cause": "its nature is to fade",
+      "analogy": "a mayfly, a soap bubble",
+      "limits": "not fragile; about duration, not strength",
+      "magnitude": "even shorter than temporary",
+      "opposite": "enduring",
+      "notThis": "fragile (breaks easily), volatile (changes unpredictably)",
+      "collocates": "___ beauty, ___ fame, ___ pleasures",
+      "sentenceFrame": "Internet fame is ___: gone within a season.",
+      "register": "literary",
+      "emotion": "wistful",
+      "decomposition": "a root meaning for a day"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "fleet",
+        "explanation": "Very close. The target is the more literary one."
+      },
+      {
+        "answerStartsWith": "transi",
+        "explanation": "Transient suggests passing through. The target emphasizes brevity."
+      },
+      {
+        "answerStartsWith": "tempor",
+        "explanation": "Temporary only means not permanent. The target is far shorter."
+      }
+    ]
+  },
+  {
+    "word": "elusive",
+    "tier": 3,
+    "acceptedStem": "elusiv",
+    "clues": {
+      "purpose": "describe what slips away when you reach for it",
+      "mechanism": "keeps escaping notice or capture",
+      "participants": "someone chasing, and the thing sought",
+      "characteristic": "hard to catch, define, or remember",
+      "cause": "its nature is to evade, or it is rare",
+      "analogy": "a bar of soap in the bath",
+      "limits": "not invisible; not absent",
+      "magnitude": "past hard to find",
+      "opposite": "obvious",
+      "notThis": "rare (few exist), vague (lacking detail)",
+      "collocates": "an ___ goal, an ___ target, an ___ answer",
+      "sentenceFrame": "The right word stayed ___, just out of reach.",
+      "register": "neutral",
+      "emotion": "frustration, yearning",
+      "decomposition": "from a root meaning to slip away by trickery"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "evas",
+        "explanation": "Evasive is deliberate dodging by a person. The target is the thing that slips away."
+      },
+      {
+        "answerStartsWith": "slipper",
+        "explanation": "Slippery is physical or tricky. The target is abstract."
+      }
+    ]
+  },
+  {
+    "word": "sardonic",
+    "tier": 3,
+    "acceptedStem": "sardon",
+    "clues": {
+      "purpose": "describe bitter, mocking humor",
+      "mechanism": "says the cutting thing with a straight face",
+      "participants": "a speaker and a target of mockery",
+      "characteristic": "dry, scornful, amused at foolishness",
+      "cause": "disillusion, weary contempt",
+      "analogy": "a raised eyebrow",
+      "limits": "not playful teasing; not simply sarcastic",
+      "magnitude": "darker than wry, short of cruel",
+      "opposite": "earnest",
+      "notThis": "sarcastic (says the opposite to mock), wry (dry, milder), cynical (distrusts motives)",
+      "collocates": "a ___ smile, ___ humor, a ___ remark",
+      "sentenceFrame": "Her ___ reply made the manager promise sound like a threat.",
+      "register": "literary",
+      "emotion": "biting amusement"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "sarcas",
+        "explanation": "Sarcastic says the opposite to mock. The target is bitter and dry in tone."
+      },
+      {
+        "answerStartsWith": "wry",
+        "explanation": "Wry is milder and more amused. The target is darker."
+      },
+      {
+        "answerStartsWith": "cynic",
+        "explanation": "Cynical is about distrusting motives. The target is a tone of mockery."
+      },
+      {
+        "answerStartsWith": "ironic",
+        "explanation": "Ironic is about a gap between expectation and outcome."
+      }
+    ]
+  },
+  {
+    "word": "jaded",
+    "tier": 3,
+    "acceptedStem": "jaded",
+    "clues": {
+      "purpose": "describe enthusiasm worn out by too much of the same",
+      "mechanism": "repeated exposure dulls the response",
+      "participants": "someone experienced, and the thing that no longer thrills",
+      "characteristic": "bored, unimpressed",
+      "cause": "too much experience, or disappointment",
+      "analogy": "a palate that has tasted everything",
+      "limits": "not depressed; not distrustful of motives",
+      "magnitude": "past bored, short of bitter",
+      "opposite": "enthusiastic",
+      "notThis": "cynical (distrusts motives), bored (passing, no history)",
+      "collocates": "a ___ eye, ___ critics, ___ about",
+      "sentenceFrame": "After ten years of reviewing restaurants, she felt ___.",
+      "register": "informal to neutral",
+      "emotion": "flat weariness"
+    },
+    "nearMisses": [
+      {
+        "answerStartsWith": "cynic",
+        "explanation": "Cynical distrusts motives. The target is dulled enthusiasm."
+      },
+      {
+        "answerStartsWith": "bored",
+        "explanation": "Bored is passing. The target comes from too much experience."
+      },
+      {
+        "answerStartsWith": "weary",
+        "explanation": "Weary is tired. The target is tired of the thing itself."
+      }
+    ]
+  }
+]
